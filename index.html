@@ -1,1 +1,453 @@
-<html><head><meta content="text/html; charset=UTF-8" http-equiv="content-type"><style type="text/css">ol{margin:0;padding:0}table td,table th{padding:0}.c0{color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:"Arial";font-style:normal}.c1{padding-top:0pt;padding-bottom:0pt;line-height:1.15;orphans:2;widows:2;text-align:left}.c3{background-color:#ffffff;max-width:451.4pt;padding:72pt 72pt 72pt 72pt}.c2{height:11pt}.title{padding-top:0pt;color:#000000;font-size:26pt;padding-bottom:3pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}.subtitle{padding-top:0pt;color:#666666;font-size:15pt;padding-bottom:16pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}li{color:#000000;font-size:11pt;font-family:"Arial"}p{margin:0;color:#000000;font-size:11pt;font-family:"Arial"}h1{padding-top:20pt;color:#000000;font-size:20pt;padding-bottom:6pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h2{padding-top:18pt;color:#000000;font-size:16pt;padding-bottom:6pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h3{padding-top:16pt;color:#434343;font-size:14pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h4{padding-top:14pt;color:#666666;font-size:12pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h5{padding-top:12pt;color:#666666;font-size:11pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h6{padding-top:12pt;color:#666666;font-size:11pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;font-style:italic;orphans:2;widows:2;text-align:left}</style></head><body class="c3 doc-content"><p class="c1"><span class="c0">&lt;!DOCTYPE html&gt;</span></p><p class="c1"><span class="c0">&lt;html lang=&quot;es&quot;&gt;</span></p><p class="c1"><span class="c0">&lt;head&gt;</span></p><p class="c1"><span class="c0">&nbsp; &lt;meta charset=&quot;UTF-8&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &lt;title&gt;&iexcl;Feliz A&ntilde;o Nuevo, Amor!&lt;/title&gt;</span></p><p class="c1"><span class="c0">&nbsp; &lt;style&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; * { box-sizing: border-box; margin: 0; padding: 0; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; html { scroll-behavior: smooth; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; body {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; min-height: 100vh;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; flex-direction: column;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; justify-content: flex-start;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: radial-gradient(circle at top, #1d1b3a, #0e0d1d 70%);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-family: &#39;Georgia&#39;, serif;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; overflow-x: hidden;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; padding: 32px 18px 64px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .scene {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: relative;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; max-width: 460px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; flex-direction: column;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; z-index: 2;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .hint {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-top: 24vh;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 18px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 0.98rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #ffd88a;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; letter-spacing: 0.5px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-align: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; animation: pulse 2s infinite;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; @keyframes pulse {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; 0%, 100% { opacity: 0.72; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; 50% { opacity: 1; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .envelope-wrapper {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: relative;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 320px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; height: 220px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; perspective: 1000px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; transition: transform 0.6s ease, opacity 0.6s ease;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .envelope-wrapper.open {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; transform: scale(0.9) translateY(40px);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; opacity: 0;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; pointer-events: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; height: 0;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; overflow: hidden;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .envelope-body {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; inset: 0;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: linear-gradient(145deg, #fff5e9, #f4dfd0);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 12px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; overflow: hidden;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border: 2px solid #e6c7b2;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .envelope-flap {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; top: 0;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; left: 0;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; height: 125px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: linear-gradient(160deg, #f9e8d9, #ebd0bd);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; clip-path: polygon(0 0, 100% 0, 50% 100%);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; transform-origin: top;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; transition: transform 0.6s ease;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; z-index: 3;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-top: 2px solid #e6c7b2;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .wax-seal {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; top: 96px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; left: 50%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; transform: translateX(-50%);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 54px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; height: 54px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: radial-gradient(circle at 30% 30%, #ff5c8a, #b81d4e);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 50%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; justify-content: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 24px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; box-shadow: 0 6px 16px rgba(184, 29, 78, 0.55);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; z-index: 4;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border: 2px solid #ff99b8;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .env-tulips-left, .env-tulips-right {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; bottom: -4px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 28px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; z-index: 5;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; pointer-events: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .env-tulips-left { left: 10px; transform: rotate(-12deg); }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .env-tulips-right { right: 10px; transform: rotate(12deg); }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .env-tulips-top-left, .env-tulips-top-right {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; top: 6px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 20px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; z-index: 4;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; pointer-events: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .env-tulips-top-left { left: 12px; transform: rotate(-20deg); }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .env-tulips-top-right { right: 12px; transform: rotate(20deg); }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .letter {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: #fffaf3;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #3a2b2c;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 18px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; padding: 26px 20px 34px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border: 2px solid #f0d7b8;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-align: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; animation: fadeInUp 0.8s ease forwards;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .letter.show { display: block; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; @keyframes fadeInUp {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; from { opacity: 0; transform: translateY(30px) scale(0.96); }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; to { opacity: 1; transform: translateY(0) scale(1); }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .letter h1 {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 1.65rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #b81d4e;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 14px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .cats-art {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 12px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: linear-gradient(180deg, #161835, #2b2350);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; padding: 12px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 18px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .message {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 1.04rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; line-height: 1.7;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #463235;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 18px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .footer-tulips {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 1.45rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; letter-spacing: 6px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 14px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .scroll-cta {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: inline-block;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-top: 6px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; padding: 10px 20px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: #ffe8ef;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #b81d4e;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 0.92rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-decoration: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-weight: bold;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .gallery-section {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-top: 28px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-align: left;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .gallery-title {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-align: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 1.3rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #b81d4e;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 6px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .gallery-subtitle {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-align: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 0.92rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #7a5c61;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 20px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .photo-card {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: #ffffff;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 16px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; padding: 12px 12px 18px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-bottom: 22px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; box-shadow: 0 10px 24px rgba(120, 62, 82, 0.14);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border: 1px solid #f2dcd0;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-align: center;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .photo-card img {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; max-height: 520px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; object-fit: cover;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 12px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: block;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: #f5ece6;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .photo-num {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; display: inline-block;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-top: 12px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 0.78rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #b81d4e;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; letter-spacing: 1px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; text-transform: uppercase;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .photo-caption {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-top: 6px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 1rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; line-height: 1.55;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #3f2d31;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .close-btn {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; margin-top: 10px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; background: #b81d4e;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; padding: 11px 22px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 0.92rem;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; .sparkle {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; position: fixed;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; top: -10px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; font-size: 14px;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; opacity: 0.8;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; animation: fall linear infinite;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; pointer-events: none;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; z-index: 1;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; @keyframes fall {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; to { transform: translateY(105vh) rotate(360deg); opacity: 0; }</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1"><span class="c0">&nbsp; &lt;/style&gt;</span></p><p class="c1"><span class="c0">&lt;/head&gt;</span></p><p class="c1"><span class="c0">&lt;body&gt;</span></p><p class="c1"><span class="c0">&nbsp; &lt;div class=&quot;scene&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &lt;p class=&quot;hint&quot; id=&quot;hint&quot;&gt;&#10024; Toca el sobre para abrir tu carta &#10024;&lt;/p&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &lt;div class=&quot;envelope-wrapper&quot; id=&quot;envelope&quot; onclick=&quot;openLetter()&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;envelope-body&quot;&gt;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;envelope-flap&quot;&gt;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;wax-seal&quot;&gt;&#10084;&#65039;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;env-tulips-top-left&quot;&gt;&#127799;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;env-tulips-top-right&quot;&gt;&#127799;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;env-tulips-left&quot;&gt;&#127799;&#127807;&#127799;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;env-tulips-right&quot;&gt;&#127799;&#127807;&#127799;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &lt;div class=&quot;letter&quot; id=&quot;letter&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;h1&gt;&iexcl;Feliz A&ntilde;o Nuevo, Amor!&lt;/h1&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;cats-art&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;100%&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;55&quot; cy=&quot;40&quot; r=&quot;2&quot; fill=&quot;#ffd88a&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;110&quot; cy=&quot;25&quot; r=&quot;2.5&quot; fill=&quot;#fff&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;290&quot; cy=&quot;35&quot; r=&quot;2&quot; fill=&quot;#ffd88a&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;320&quot; cy=&quot;60&quot; r=&quot;2.5&quot; fill=&quot;#ff99b8&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;180&quot; cy=&quot;22&quot; r=&quot;2&quot; fill=&quot;#ffd88a&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M40 175 L40 135&quot; stroke=&quot;#4d8b55&quot; stroke-width=&quot;4&quot; stroke-linecap=&quot;round&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M40 160 Q25 150 28 138&quot; stroke=&quot;#4d8b55&quot; stroke-width=&quot;3&quot; fill=&quot;none&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M32 135 Q40 112 48 135 Q40 142 32 135Z&quot; fill=&quot;#ff5c8a&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M58 175 L58 142&quot; stroke=&quot;#4d8b55&quot; stroke-width=&quot;4&quot; stroke-linecap=&quot;round&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M50 142 Q58 122 66 142 Q58 149 50 142Z&quot; fill=&quot;#ffd166&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;ellipse cx=&quot;145&quot; cy=&quot;145&quot; rx=&quot;34&quot; ry=&quot;30&quot; fill=&quot;#1b1b24&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;145&quot; cy=&quot;105&quot; r=&quot;25&quot; fill=&quot;#1b1b24&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;polygon points=&quot;124,88 128,66 142,84&quot; fill=&quot;#1b1b24&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;polygon points=&quot;166,88 162,66 148,84&quot; fill=&quot;#1b1b24&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;137&quot; cy=&quot;102&quot; r=&quot;4&quot; fill=&quot;#ffd166&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;153&quot; cy=&quot;102&quot; r=&quot;4&quot; fill=&quot;#ffd166&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;137&quot; cy=&quot;102&quot; r=&quot;1.8&quot; fill=&quot;#111&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;153&quot; cy=&quot;102&quot; r=&quot;1.8&quot; fill=&quot;#111&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;polygon points=&quot;142,109 148,109 145,113&quot; fill=&quot;#ff8fab&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;ellipse cx=&quot;215&quot; cy=&quot;145&quot; rx=&quot;34&quot; ry=&quot;30&quot; fill=&quot;#8d5b3e&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;215&quot; cy=&quot;105&quot; r=&quot;25&quot; fill=&quot;#8d5b3e&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;polygon points=&quot;194,88 198,66 212,84&quot; fill=&quot;#8d5b3e&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;polygon points=&quot;236,88 232,66 218,84&quot; fill=&quot;#8d5b3e&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;207&quot; cy=&quot;102&quot; r=&quot;4&quot; fill=&quot;#ffd166&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;223&quot; cy=&quot;102&quot; r=&quot;4&quot; fill=&quot;#ffd166&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;207&quot; cy=&quot;102&quot; r=&quot;1.8&quot; fill=&quot;#111&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;circle cx=&quot;223&quot; cy=&quot;102&quot; r=&quot;1.8&quot; fill=&quot;#111&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;polygon points=&quot;212,109 218,109 215,113&quot; fill=&quot;#ffb3c6&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;rect x=&quot;122&quot; y=&quot;124&quot; width=&quot;116&quot; height=&quot;14&quot; rx=&quot;7&quot; fill=&quot;#e63946&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;rect x=&quot;140&quot; y=&quot;124&quot; width=&quot;12&quot; height=&quot;14&quot; fill=&quot;#ffd166&quot; opacity=&quot;0.8&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;rect x=&quot;180&quot; y=&quot;124&quot; width=&quot;12&quot; height=&quot;14&quot; fill=&quot;#ffd166&quot; opacity=&quot;0.8&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;text x=&quot;180&quot; y=&quot;72&quot; text-anchor=&quot;middle&quot; font-size=&quot;22&quot;&gt;&#128151;&lt;/text&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M302 175 L302 135&quot; stroke=&quot;#4d8b55&quot; stroke-width=&quot;4&quot; stroke-linecap=&quot;round&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M294 135 Q302 112 310 135 Q302 142 294 135Z&quot; fill=&quot;#ff758f&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M320 175 L320 142&quot; stroke=&quot;#4d8b55&quot; stroke-width=&quot;4&quot; stroke-linecap=&quot;round&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;path d=&quot;M312 142 Q320 122 328 142 Q320 149 312 142Z&quot; fill=&quot;#ffd166&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;rect x=&quot;0&quot; y=&quot;172&quot; width=&quot;360&quot; height=&quot;18&quot; fill=&quot;#3a2f5c&quot;/&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/svg&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;p class=&quot;message&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; Feliz a&ntilde;o nuevo, mi hermosa beb&eacute;, gracias por todo, dedicarme tu tiempo, tu cari&ntilde;o, amor, besitos &#129402; y todo ese amor apesar de todos los problemas beb&eacute; &#129402;, que sigamos juntos m&aacute;s tiempo y lleguemos hacer un hermoso futuro juntos beb&eacute; y m&aacute;s que nada el no dejarme ir a pesar de todos mis errores beb&eacute; &#128532;, te amo mucho amor &#129730;&#128151;, gracias por todo y sigamos formando un futuro juntos beb&eacute; &#129402;&#128151;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;/p&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;footer-tulips&quot;&gt;&#127799;&#128049;&#10084;&#65039;&#128049;&#127799;&lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;a class=&quot;scroll-cta&quot; href=&quot;#galeria&quot;&gt;&darr; Baja a ver nuestros 14 recuerdos &darr;&lt;/a&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;section class=&quot;gallery-section&quot; id=&quot;galeria&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;h2 class=&quot;gallery-title&quot;&gt;Nuestros 14 recuerdos&lt;/h2&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;gallery-subtitle&quot;&gt;Desliza hacia abajo para revivir cada momento &#128151;&lt;/p&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40560.jpg&quot; alt=&quot;Recuerdo 1&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 1 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Nuestro mini universo navide&ntilde;o, beb&eacute; &#10084;&#65039;&#127876;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40558.jpg&quot; alt=&quot;Recuerdo 2&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 2 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Mi lugar favorito para descansar es a tu lado &#129402;&#129730;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40557.jpg&quot; alt=&quot;Recuerdo 3&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 3 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Hasta en nuestras fotos m&aacute;s chistosas me enamoras &#128151;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40556.jpg&quot; alt=&quot;Recuerdo 4&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 4 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Un recuerdo que guardo en el pecho para siempre &#128248;&#127799;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40555.jpg&quot; alt=&quot;Recuerdo 5&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 5 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Tu sonrisa ilumina hasta mis d&iacute;as m&aacute;s pesados &#10024;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40554.jpg&quot; alt=&quot;Recuerdo 6&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 6 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Gracias por mirarme siempre con tanto cari&ntilde;o &#129401;&#128151;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40553.jpg&quot; alt=&quot;Recuerdo 7&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 7 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Cada detalle tuyo me hace amarte m&aacute;s cada d&iacute;a &#127799;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40552.jpg&quot; alt=&quot;Recuerdo 8&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 8 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Agarrados de la mano, pase lo que pase &#129730;&#10084;&#65039;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40551.jpg&quot; alt=&quot;Recuerdo 9&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 9 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Contigo todo se siente m&aacute;s bonito y real &#128151;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40550.jpg&quot; alt=&quot;Recuerdo 10&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 10 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Te amo, hermosa; qu&eacute; ternura ver de d&oacute;nde vienes y lo incre&iacute;ble que eres &#129402;&#127799;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40549.jpg&quot; alt=&quot;Recuerdo 11&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 11 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;En la penumbra o en la luz, siempre quiero estar pegadito a ti &#127769;&#128151;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40548.jpg&quot; alt=&quot;Recuerdo 12&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 12 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Otra postal de nosotros que me sigue robando suspiros &#129293;&#127799;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40547.jpg&quot; alt=&quot;Recuerdo 13&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 13 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Compartiendo d&iacute;as, cansancio y cari&ntilde;o en cada rinc&oacute;n &#129402;&#129730;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;article class=&quot;photo-card&quot;&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;img src=&quot;40546.jpg&quot; alt=&quot;Recuerdo 14&quot; /&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;photo-num&quot;&gt;Recuerdo 14 de 14&lt;/span&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;photo-caption&quot;&gt;Qu&eacute; bonita graduaci&oacute;n junto con la persona que m&aacute;s amo &#127799;&#128151;&lt;/p&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/article&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;/section&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; &lt;button class=&quot;close-btn&quot; onclick=&quot;closeLetter()&quot;&gt;Volver a cerrar&lt;/button&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c1"><span class="c0">&nbsp; &lt;/div&gt;</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &lt;script&gt;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; function openLetter() {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;envelope&#39;).classList.add(&#39;open&#39;);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;hint&#39;).style.display = &#39;none&#39;;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;letter&#39;).classList.add(&#39;show&#39;);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; window.scrollTo({ top: 0, behavior: &#39;smooth&#39; });</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; function closeLetter() {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;letter&#39;).classList.remove(&#39;show&#39;);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;envelope&#39;).classList.remove(&#39;open&#39;);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;hint&#39;).style.display = &#39;block&#39;;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; window.scrollTo({ top: 0, behavior: &#39;smooth&#39; });</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1 c2"><span class="c0"></span></p><p class="c1"><span class="c0">&nbsp; &nbsp; const icons = [&#39;&#10024;&#39;, &#39;&#127799;&#39;, &#39;&#128151;&#39;, &#39;&#11088;&#39;];</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; for (let i = 0; i &lt; 18; i++) {</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; const el = document.createElement(&#39;div&#39;);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; el.className = &#39;sparkle&#39;;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; el.textContent = icons[Math.floor(Math.random() * icons.length)];</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; el.style.left = Math.random() * 100 + &#39;vw&#39;;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; el.style.animationDuration = (4 + Math.random() * 5) + &#39;s&#39;;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; el.style.animationDelay = Math.random() * 4 + &#39;s&#39;;</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; &nbsp; document.body.appendChild(el);</span></p><p class="c1"><span class="c0">&nbsp; &nbsp; }</span></p><p class="c1"><span class="c0">&nbsp; &lt;/script&gt;</span></p><p class="c1"><span class="c0">&lt;/body&gt;</span></p><p class="c1"><span class="c0">&lt;/html&gt;</span></p><p class="c1 c2"><span class="c0"></span></p></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Feliz Año Nuevo, Amor!</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      background: radial-gradient(circle at top, #1d1b3a, #0e0d1d 70%);
+      font-family: 'Georgia', serif;
+      color: #fff;
+      overflow-x: hidden;
+      padding: 32px 18px 64px;
+    }
+
+    .scene {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .hint {
+      margin-top: 24vh;
+      margin-bottom: 18px;
+      font-size: 0.98rem;
+      color: #ffd88a;
+      letter-spacing: 0.5px;
+      text-align: center;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+
+    .envelope-wrapper {
+      position: relative;
+      width: 320px;
+      height: 220px;
+      cursor: pointer;
+      perspective: 1000px;
+      transition: transform 0.6s ease, opacity 0.6s ease;
+    }
+
+    .envelope-wrapper.open {
+      transform: scale(0.9) translateY(40px);
+      opacity: 0;
+      pointer-events: none;
+      height: 0;
+      overflow: hidden;
+    }
+
+    .envelope-body {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(145deg, #fff5e9, #f4dfd0);
+      border-radius: 12px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+      border: 2px solid #e6c7b2;
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 125px;
+      background: linear-gradient(160deg, #f9e8d9, #ebd0bd);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top;
+      transition: transform 0.6s ease;
+      z-index: 3;
+      border-top: 2px solid #e6c7b2;
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: 96px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 54px;
+      height: 54px;
+      background: radial-gradient(circle at 30% 30%, #ff5c8a, #b81d4e);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: 0 6px 16px rgba(184, 29, 78, 0.55);
+      z-index: 4;
+      border: 2px solid #ff99b8;
+    }
+
+    .env-tulips-left, .env-tulips-right {
+      position: absolute;
+      bottom: -4px;
+      font-size: 28px;
+      z-index: 5;
+      pointer-events: none;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+    }
+    .env-tulips-left { left: 10px; transform: rotate(-12deg); }
+    .env-tulips-right { right: 10px; transform: rotate(12deg); }
+
+    .env-tulips-top-left, .env-tulips-top-right {
+      position: absolute;
+      top: 6px;
+      font-size: 20px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .env-tulips-top-left { left: 12px; transform: rotate(-20deg); }
+    .env-tulips-top-right { right: 12px; transform: rotate(20deg); }
+
+    .letter {
+      display: none;
+      width: 100%;
+      background: #fffaf3;
+      color: #3a2b2c;
+      border-radius: 18px;
+      padding: 26px 20px 34px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      border: 2px solid #f0d7b8;
+      text-align: center;
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    .letter.show { display: block; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .letter h1 {
+      font-size: 1.65rem;
+      color: #b81d4e;
+      margin-bottom: 14px;
+    }
+
+    .cats-art {
+      width: 100%;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #161835, #2b2350);
+      padding: 12px;
+      margin-bottom: 18px;
+    }
+
+    .message {
+      font-size: 1.04rem;
+      line-height: 1.7;
+      color: #463235;
+      margin-bottom: 18px;
+    }
+
+    .footer-tulips {
+      font-size: 1.45rem;
+      letter-spacing: 6px;
+      margin-bottom: 14px;
+    }
+
+    .scroll-cta {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #ffe8ef;
+      color: #b81d4e;
+      font-size: 0.92rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .gallery-section {
+      margin-top: 28px;
+      text-align: left;
+    }
+
+    .gallery-title {
+      text-align: center;
+      font-size: 1.3rem;
+      color: #b81d4e;
+      margin-bottom: 6px;
+    }
+
+    .gallery-subtitle {
+      text-align: center;
+      font-size: 0.92rem;
+      color: #7a5c61;
+      margin-bottom: 20px;
+    }
+
+    .photo-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 12px 12px 18px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 24px rgba(120, 62, 82, 0.14);
+      border: 1px solid #f2dcd0;
+      text-align: center;
+    }
+
+    .photo-card img {
+      width: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      background: #f5ece6;
+    }
+
+    .photo-num {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: #b81d4e;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .photo-caption {
+      margin-top: 6px;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #3f2d31;
+    }
+
+    .close-btn {
+      margin-top: 10px;
+      background: #b81d4e;
+      color: #fff;
+      border: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    .sparkle {
+      position: fixed;
+      top: -10px;
+      font-size: 14px;
+      opacity: 0.8;
+      animation: fall linear infinite;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(105vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scene">
+    <p class="hint" id="hint">✨ Toca el sobre para abrir tu carta ✨</p>
+
+    <div class="envelope-wrapper" id="envelope" onclick="openLetter()">
+      <div class="envelope-body"></div>
+      <div class="envelope-flap"></div>
+      <div class="wax-seal">❤️</div>
+      <div class="env-tulips-top-left">🌷</div>
+      <div class="env-tulips-top-right">🌷</div>
+      <div class="env-tulips-left">🌷🌿🌷</div>
+      <div class="env-tulips-right">🌷🌿🌷</div>
+    </div>
+
+    <div class="letter" id="letter">
+      <h1>¡Feliz Año Nuevo, Amor!</h1>
+
+      <div class="cats-art">
+        <svg viewBox="0 0 360 190" width="100%" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="55" cy="40" r="2" fill="#ffd88a"/>
+          <circle cx="110" cy="25" r="2.5" fill="#fff"/>
+          <circle cx="290" cy="35" r="2" fill="#ffd88a"/>
+          <circle cx="320" cy="60" r="2.5" fill="#ff99b8"/>
+          <circle cx="180" cy="22" r="2" fill="#ffd88a"/>
+          <path d="M40 175 L40 135" stroke="#4d8b55" stroke-width="4" stroke-linecap="round"/>
+          <path d="M40 160 Q25 150 28 138" stroke="#4d8b55" stroke-width="3" fill="none"/>
+          <path d="M32 135 Q40 112 48 135 Q40 142 32 135Z" fill="#ff5c8a"/>
+          <path d="M58 175 L58 142" stroke="#4d8b55" stroke-width="4" stroke-linecap="round"/>
+          <path d="M50 142 Q58 122 66 142 Q58 149 50 142Z" fill="#ffd166"/>
+          <ellipse cx="145" cy="145" rx="34" ry="30" fill="#1b1b24"/>
+          <circle cx="145" cy="105" r="25" fill="#1b1b24"/>
+          <polygon points="124,88 128,66 142,84" fill="#1b1b24"/>
+          <polygon points="166,88 162,66 148,84" fill="#1b1b24"/>
+          <circle cx="137" cy="102" r="4" fill="#ffd166"/>
+          <circle cx="153" cy="102" r="4" fill="#ffd166"/>
+          <circle cx="137" cy="102" r="1.8" fill="#111"/>
+          <circle cx="153" cy="102" r="1.8" fill="#111"/>
+          <polygon points="142,109 148,109 145,113" fill="#ff8fab"/>
+          <ellipse cx="215" cy="145" rx="34" ry="30" fill="#8d5b3e"/>
+          <circle cx="215" cy="105" r="25" fill="#8d5b3e"/>
+          <polygon points="194,88 198,66 212,84" fill="#8d5b3e"/>
+          <polygon points="236,88 232,66 218,84" fill="#8d5b3e"/>
+          <circle cx="207" cy="102" r="4" fill="#ffd166"/>
+          <circle cx="223" cy="102" r="4" fill="#ffd166"/>
+          <circle cx="207" cy="102" r="1.8" fill="#111"/>
+          <circle cx="223" cy="102" r="1.8" fill="#111"/>
+          <polygon points="212,109 218,109 215,113" fill="#ffb3c6"/>
+          <rect x="122" y="124" width="116" height="14" rx="7" fill="#e63946"/>
+          <rect x="140" y="124" width="12" height="14" fill="#ffd166" opacity="0.8"/>
+          <rect x="180" y="124" width="12" height="14" fill="#ffd166" opacity="0.8"/>
+          <text x="180" y="72" text-anchor="middle" font-size="22">💗</text>
+          <path d="M302 175 L302 135" stroke="#4d8b55" stroke-width="4" stroke-linecap="round"/>
+          <path d="M294 135 Q302 112 310 135 Q302 142 294 135Z" fill="#ff758f"/>
+          <path d="M320 175 L320 142" stroke="#4d8b55" stroke-width="4" stroke-linecap="round"/>
+          <path d="M312 142 Q320 122 328 142 Q320 149 312 142Z" fill="#ffd166"/>
+          <rect x="0" y="172" width="360" height="18" fill="#3a2f5c"/>
+        </svg>
+      </div>
+
+      <p class="message">
+        Feliz año nuevo, mi hermosa bebé, gracias por todo, dedicarme tu tiempo, tu cariño, amor, besitos 🥺 y todo ese amor apesar de todos los problemas bebé 🥺, que sigamos juntos más tiempo y lleguemos hacer un hermoso futuro juntos bebé y más que nada el no dejarme ir a pesar de todos mis errores bebé 😔, te amo mucho amor 🫂💗, gracias por todo y sigamos formando un futuro juntos bebé 🥺💗
+      </p>
+
+      <div class="footer-tulips">🌷🐱❤️🐱🌷</div>
+      <a class="scroll-cta" href="#galeria">↓ Baja a ver nuestros 14 recuerdos ↓</a>
+
+      <section class="gallery-section" id="galeria">
+        <h2 class="gallery-title">Nuestros 14 recuerdos</h2>
+        <p class="gallery-subtitle">Desliza hacia abajo para revivir cada momento 💗</p>
+
+        <article class="photo-card">
+          <img src="40560.jpg" alt="Recuerdo 1" />
+          <span class="photo-num">Recuerdo 1 de 14</span>
+          <p class="photo-caption">Nuestro mini universo navideño, bebé ❤️🎄</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40558.jpg" alt="Recuerdo 2" />
+          <span class="photo-num">Recuerdo 2 de 14</span>
+          <p class="photo-caption">Mi lugar favorito para descansar es a tu lado 🥺🫂</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40557.jpg" alt="Recuerdo 3" />
+          <span class="photo-num">Recuerdo 3 de 14</span>
+          <p class="photo-caption">Hasta en nuestras fotos más chistosas me enamoras 💗</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40556.jpg" alt="Recuerdo 4" />
+          <span class="photo-num">Recuerdo 4 de 14</span>
+          <p class="photo-caption">Un recuerdo que guardo en el pecho para siempre 📸🌷</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40555.jpg" alt="Recuerdo 5" />
+          <span class="photo-num">Recuerdo 5 de 14</span>
+          <p class="photo-caption">Tu sonrisa ilumina hasta mis días más pesados ✨</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40554.jpg" alt="Recuerdo 6" />
+          <span class="photo-num">Recuerdo 6 de 14</span>
+          <p class="photo-caption">Gracias por mirarme siempre con tanto cariño 🥹💗</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40553.jpg" alt="Recuerdo 7" />
+          <span class="photo-num">Recuerdo 7 de 14</span>
+          <p class="photo-caption">Cada detalle tuyo me hace amarte más cada día 🌷</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40552.jpg" alt="Recuerdo 8" />
+          <span class="photo-num">Recuerdo 8 de 14</span>
+          <p class="photo-caption">Agarrados de la mano, pase lo que pase 🫂❤️</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40551.jpg" alt="Recuerdo 9" />
+          <span class="photo-num">Recuerdo 9 de 14</span>
+          <p class="photo-caption">Contigo todo se siente más bonito y real 💗</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40550.jpg" alt="Recuerdo 10" />
+          <span class="photo-num">Recuerdo 10 de 14</span>
+          <p class="photo-caption">Te amo, hermosa; qué ternura ver de dónde vienes y lo increíble que eres 🥺🌷</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40549.jpg" alt="Recuerdo 11" />
+          <span class="photo-num">Recuerdo 11 de 14</span>
+          <p class="photo-caption">En la penumbra o en la luz, siempre quiero estar pegadito a ti 🌙💗</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40548.jpg" alt="Recuerdo 12" />
+          <span class="photo-num">Recuerdo 12 de 14</span>
+          <p class="photo-caption">Otra postal de nosotros que me sigue robando suspiros 🤍🌷</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40547.jpg" alt="Recuerdo 13" />
+          <span class="photo-num">Recuerdo 13 de 14</span>
+          <p class="photo-caption">Compartiendo días, cansancio y cariño en cada rincón 🥺🫂</p>
+        </article>
+
+        <article class="photo-card">
+          <img src="40546.jpg" alt="Recuerdo 14" />
+          <span class="photo-num">Recuerdo 14 de 14</span>
+          <p class="photo-caption">Qué bonita graduación junto con la persona que más amo 🌷💗</p>
+        </article>
+      </section>
+
+      <button class="close-btn" onclick="closeLetter()">Volver a cerrar</button>
+    </div>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById('envelope').classList.add('open');
+      document.getElementById('hint').style.display = 'none';
+      document.getElementById('letter').classList.add('show');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeLetter() {
+      document.getElementById('letter').classList.remove('show');
+      document.getElementById('envelope').classList.remove('open');
+      document.getElementById('hint').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    const icons = ['✨', '🌷', '💗', '⭐'];
+    for (let i = 0; i < 18; i++) {
+      const el = document.createElement('div');
+      el.className = 'sparkle';
+      el.textContent = icons[Math.floor(Math.random() * icons.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.animationDuration = (4 + Math.random() * 5) + 's';
+      el.style.animationDelay = Math.random() * 4 + 's';
+      document.body.appendChild(el);
+    }
+  </script>
+</body>
+</html>
